@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CGPA / SGPA Calculator</title>
+
+    <link rel="stylesheet" href="CGPA-SGPA-style.css">
+</head>
+<body>
+
+    <button id="themeBtn">🌙 Dark Mode</button>
+
+    <div class="container">
+
+        <h1>🎓 CGPA & SGPA Calculator</h1>
+
+        <p class="subtitle">
+            Calculate CGPA, SGPA, Percentage & Grades Easily
+        </p>
+
+        <h2>Enter Subject Details:-</h2>
+
+        <div id="subjects-container">
+
+            <div class="subject">
+
+                <input
+                    type="text"
+                    class="subject-name"
+                    placeholder="Enter Subject Name"
+                >
+
+                <input
+                    type="number"
+                    class="marks"
+                    placeholder="Enter Marks"
+                    min="0"
+                    max="100"
+                >
+
+            </div>
+
+        </div>
+
+        <br>
+
+        <button id="addSubjectBtn">➕ Add Subject</button>
+
+        <button id="calculateBtn">📊 Calculate Result</button>
+
+        <hr>
+
+        <h2>Subject Wise Grades</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Subject</th>
+                    <th>Marks</th>
+                    <th>Grade</th>
+                    <th>Grade Point</th>
+                </tr>
+            </thead>
+
+            <tbody id="resultTableBody">
+            </tbody>
+        </table>
+
+        <hr>
+
+        <h2>🏆 Overall Result:-</h2>
+
+        <div class="result-box">
+
+            <p>
+                <strong>Total Subjects :</strong>
+                <span id="totalSubjects">0</span>
+            </p>
+
+            <p>
+                <strong>Average Marks :</strong>
+                <span id="averageMarks">0</span>
+            </p>
+
+            <p>
+                <strong>SGPA :</strong>
+                <span id="sgpa">0.00</span>
+            </p>
+
+            <p>
+                <strong>CGPA :</strong>
+                <span id="cgpa">0.00</span>
+            </p>
+
+            <p>
+                <strong>Percentage :</strong>
+                <span id="percentage">0%</span>
+            </p>
+
+            <p>
+                <strong>Overall Grade :</strong>
+                <span id="overallGrade">-</span>
+            </p>
+
+        </div>
+
+        <br>
+
+        <a href="index.html">
+            <button class="back-btn">Back to Home</button>
+        </a>
+
+    </div>
+
+    <script src="CGPA-SGPA.js"></script>
+
+</body>
+</html>

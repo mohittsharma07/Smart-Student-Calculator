@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculator</title>
+    <link rel="stylesheet" href="Age-style.css">
+</head>
+<body>
+
+    <h1>Age Calculator</h1>
+
+    <button id="themeBtn">🌙 Dark Mode</button>
+
+    <div class="age-container">
+
+        <h2>Enter Your Date of Birth :-</h2>
+
+        <input type="date" id="dob">
+
+        <br><br>
+
+        <button id="calculateBtn">
+            Calculate Age
+        </button>
+
+        <div id="result" style="display: none;">
+
+            <h3>🎂 Your Age</h3>
+
+            <p id="Years"></p>
+            <p id="Months"></p>
+            <p id="Days"></p>
+
+            <h3>📅 Total Life</h3>
+
+            <p id="totalDays"></p>
+            <p id="totalHours"></p>
+            <p id="totalMinutes"></p>
+            <p id="totalSeconds"></p>
+
+            <h3>🎉 Next Birthday</h3>
+
+            <p id="nextBirthday"></p>
+            <p id="birthdayCountdown"></p>
+
+        </div>
+
+        <br>
+
+        <a href="index.html">
+            <button class="back-btn">
+                 Back to Home
+            </button>
+        </a>
+
+    </div>
+
+    <script src="Age.js"></script>
+
+</body>
+</html>

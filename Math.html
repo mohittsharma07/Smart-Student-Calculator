@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Math Tools</title>
+
+    <link rel="stylesheet" href="Math-style.css">
+</head>
+<body>
+
+    <button id="themeBtn">🌙 Dark Mode</button>
+
+    <div class="container">
+
+        <h1> Advanced Math Tools</h1>
+
+        <p class="subtitle">
+            
+        </p>
+
+        <div class="input-box">
+
+            <label for="toolSelect">
+                Select Tool
+            </label>
+
+            <select id="toolSelect">
+
+                <option value="">
+                    Select Tool
+                </option>
+
+                <option value="square">
+                    Square Calculator
+                </option>
+
+                <option value="cube">
+                    Cube Calculator
+                </option>
+
+                <option value="sqrt">
+                    Square Root Calculator
+                </option>
+
+                <option value="power">
+                    Power Calculator
+                </option>
+
+                <option value="hcf">
+                    HCF Calculator
+                </option>
+
+                <option value="lcm">
+                    LCM Calculator
+                </option>
+
+                <option value="percentage">
+                    Percentage Calculator
+                </option>
+
+                <option value="factorial">
+                    Factorial Calculator
+                </option>
+
+            </select>
+
+        </div>
+
+        <div id="toolArea">
+
+            <div class="input-box">
+
+                <label>
+                    First Value
+                </label>
+
+                <input
+                    type="number"
+                    id="num1"
+                    placeholder="Enter First Value"
+                >
+
+            </div>
+
+            <div class="input-box">
+
+                <label>
+                    Second Value
+                </label>
+
+                <input
+                    type="number"
+                    id="num2"
+                    placeholder="Enter Second Value"
+                >
+
+            </div>
+
+            <button id="calculateBtn">
+                📊 Calculate
+            </button>
+
+        </div>
+
+        <hr>
+
+        <div class="result-box">
+
+            <h2>Result :-</h2>
+
+            <div id="result">
+                0
+            </div>
+
+        </div>
+
+        <a href="index.html">
+            <button class="back-btn">
+                 Back To Home
+            </button>
+        </a>
+
+    </div>
+
+    <script src="Math.js"></script>
+
+</body>
+</html>
